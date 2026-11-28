@@ -3,6 +3,7 @@
 Mémoire anti-doublon. Les lignes de plus de 30 jours sont élaguées à chaque passage.
 Format : `- AAAA-MM-JJ HH:MM — [nature] sujet — chemin`
 
+- 2026-11-28 20:15 — [stack] Amazon EKS 1.34 : rappel à 4 jours de la fin du support standard (2 décembre), bascule automatique en support étendu facturé 0,60 $/cluster/heure — exostic/daily/2026/11/2026-11-28-brief-exostic.md
 - 2026-11-26 20:15 — [marche] PLFSS 2027 : échec de la commission mixte paritaire (26 nov.), retour à l'Assemblée nationale pour nouvelle lecture (commission dès le 30 nov., séance publique annoncée à partir du 7 déc.) — exostic/daily/2026/11/2026-11-26-brief-exostic.md
 - 2026-11-25 20:15 — [securite] Traefik : trois avis de sécurité (déni de service non authentifié via la compression Brotli, contournement de l'authentification TLS multi-locataires), correctifs 3.7.20/3.8.0/2.11.64 — exostic/daily/2026/11/2026-11-25-brief-exostic.md
 - 2026-11-23 20:15 — [securite] GitLab : patch critique (CVE-2026-132825, Ruby, RCE potentielle) pour instances auto-hébergées, versions 19.6.1/19.5.8/19.4.10 — exostic/daily/2026/11/2026-11-23-brief-exostic.md
@@ -22,5 +23,3 @@ Format : `- AAAA-MM-JJ HH:MM — [nature] sujet — chemin`
 - 2026-11-08 20:15 — [marche] PLF 2027 : première partie rejetée à l'Assemblée nationale le 4 novembre (article 119, alinéa 3, du Règlement), texte transmis au Sénat, examen en commission des finances débuté le 12 novembre — exostic/daily/2026/11/2026-11-08-brief-exostic.md
 - 2026-11-08 20:15 — [marche] PLFSS 2027 : calendrier sénatorial confirmé officiellement par la commission des finances du Sénat, du 9 au 18 novembre, scrutin public solennel annoncé le 18 novembre — exostic/daily/2026/11/2026-11-08-brief-exostic.md
 - 2026-11-08 20:15 — [marche] NIS 2 : le projet de loi « résilience » revient en séance publique à l'Assemblée nationale le 9 novembre, un mois après son retrait du 6 octobre — exostic/daily/2026/11/2026-11-08-brief-exostic.md
-- 2026-10-28 20:15 — [stack] Node.js : Node 24 passe en maintenance LTS (20 octobre) et Node 26 devient Active LTS (28 octobre), calendrier officiel `nodejs/Release` — exostic/daily/2026/10/2026-10-28-brief-exostic.md
-- 2026-10-28 20:15 — [marche] PLF 2027 : reprise confirmée du débat sur la première partie le 27 octobre, vote solennel désormais fixé au 3 novembre (page officielle Assemblée nationale) — exostic/daily/2026/10/2026-10-28-brief-exostic.md
