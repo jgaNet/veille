@@ -41,7 +41,7 @@ Format d'une ligne du tableau :
 
 | Indicateur | Valeur | Période | Source | Lien | Relevé le |
 | --- | --- | --- | --- | --- | --- |
-| Surfaces brûlées en Europe, année en cours | 692 419 ha depuis le 1ᵉˣ janv. 2026 (comparable à la moyenne 2006-2025 pour la même période) ; revu le 9 nov., valeur inchangée depuis le 7 oct. (page non mise à jour en période hivernale) ; revu de nouveau le 14 nov. : nouvelle valeur 703 709 ha au 4 nov. (mise à jour de routine, pas de franchissement notable) ; revérifiée le 19 nov., valeur inchangée ; portail effis.jrc.ec.europa.eu illisible le 27 nov. (redirection vers forest-fire.emergency.copernicus.eu, page d'accueil sans surface brûlée cumulée) — valeur retenue inchangée depuis le 19 nov., à relire via le portail statistique dédié au prochain passage | 1ᵉˣ janv.-7 oct. 2026 (page) ; mise à jour au 4 nov. ; revérifiée le 19 nov. ; portail illisible le 27 nov. | Commission européenne, JRC / EFFIS (European Forest Fire Information System) | https://effis.jrc.ec.europa.eu/ | 2026-11-27 |
+| Surfaces brûlées en Europe, année en cours | 692 419 ha depuis le 1ᵉˣ janv. 2026 (comparable à la moyenne 2006-2025 pour la même période) ; revu le 9 nov., valeur inchangée depuis le 7 oct. (page non mise à jour en période hivernale) ; revu de nouveau le 14 nov. : nouvelle valeur 703 709 ha au 4 nov. (mise à jour de routine, pas de franchissement notable) ; revu de nouveau le 19 nov., valeur inchangée ; portail effis.jrc.ec.europa.eu illisible les 27 et 28 nov. (redirection vers forest-fire.emergency.copernicus.eu, page de statistiques en chargement dynamique sans chiffre exploitable à l'outil) — valeur retenue inchangée depuis le 19 nov., à relire via le portail statistique dédié au prochain passage | 1ᵉˣ janv.-7 oct. 2026 (page) ; mise à jour au 4 nov. ; revu de nouveau le 19 nov. ; portail illisible les 27 et 28 nov. | Commission européenne, JRC / EFFIS (European Forest Fire Information System) | https://effis.jrc.ec.europa.eu/ | 2026-11-28 |
 | Niveau des nappes en France | 64 % des points sous les normales au 1ᵉˣ novembre 2026 (contre 66 % au 1ᵉˣ octobre 2026) ; 18 % (16 % au 1ᵉˣ oct.) au-dessus des normales ; situation plus favorable qu'au 1ᵉˣ novembre 2025 (seulement 32 % des points au-dessus des normales à cette date, contre 18 % cette année) — écart interannuel à noter avec prudence (période différente) | 1ᵉˣ novembre 2026 | BRGM, bulletin de situation des nappes au 1er novembre 2026 (publié le 9 nov. 2026, lu directement) | https://www.brgm.fr/fr/actualite/communique-presse/nappes-eau-souterraine-au-1er-novembre-2026 | 2026-11-12 |
 
 | Déclin des populations de vertébrés suivies (Indice Planète Vivante) | déclin moyen de 73 % de l'abondance des populations suivies entre 1970 et 2022 (35 803 séries de populations, 5 790 espèces de vertébrés) ; par milieu : eau douce −85 %, milieux terrestres −69 %, milieux marins −59 % (ces répartitions par milieu et par région reprises d'une source de presse indépendante, non relues dans le rapport technique complet) ; environ la moitié des populations suivies stables ou en hausse ; édition 2026 cohérente avec celle de 2024, +295 espèces et +967 populations suivies. Indice calculé par la Zoological Society of London (ZSL), publié par le WWF (ONG) | 1970-2022 | WWF / ZSL, *2026 Living Planet Report* (8 oct. 2026) | https://www.worldwildlife.org/publications/2026-living-planet-report/ | 2026-10-11 |
@@ -85,6 +85,16 @@ correction déjà appliquée à `echeances.md` le 2026-11-22. Rien d'autre n'est
 perdu : toute évolution significative figure déjà, datée, dans les tableaux
 ci-dessus et dans les briefs quotidiens cités.)*
 
+- Passage du 2026-11-28 (brief) : EFFIS/JRC toujours illisible — le portail statistique dédié
+  (forest-fire.emergency.copernicus.eu/apps/effis.statistics/estimates) charge dynamiquement
+  sans servir de chiffre exploitable à l'outil ; valeur retenue inchangée depuis le 19 nov.
+  (703 709 ha au 4 nov.). CO₂ Mauna Loa, ENSO et bulletin BRGM non dus à réactualisation, non
+  revérifiés directement aujourd'hui. Budget de la mission Écologie (PLF 2027, Sénat) :
+  discussion en séance toujours fixée au 30 nov., recherche ciblée sur les amendements déposés
+  sans chiffre nouveau trouvé. Restriction PFAS (ECHA), calendrier IPBES, date de l'INC-5.4 et
+  de l'AR7 du GIEC : non revérifiés directement aujourd'hui. Deux dossiers « à réévaluer »
+  résolus ce jour (COP31 — rapport de synthèse de l'ENB ; Mount Pleasant, Australie — vote
+  confirmé), détaillés dans le brief du jour et dans `echeances.md`.
 - Passage du 2026-11-27 (brief) : CO₂ Mauna Loa (page NOAA GML relue
   directement, toujours 426,69 ppm pour octobre, page toujours datée du
   19 nov.) revérifié sans changement. EFFIS/JRC illisible aujourd'hui : le
