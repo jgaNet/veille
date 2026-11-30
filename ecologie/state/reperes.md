@@ -15,7 +15,7 @@ Format d'une ligne du tableau :
 
 | Indicateur | Valeur | Période | Source | Lien | Relevé le |
 | --- | --- | --- | --- | --- | --- |
-| CO₂ atmosphérique, moyenne mensuelle (Mauna Loa) | 426,69 ppm pour octobre 2026, contre 426,07 ppm en septembre 2026 (+0,62 ppm sur un mois) ; donnée de la dernière année encore préliminaire ; comparaison octobre 2025 non relue à la source ce jour | octobre 2026 | NOAA GML, *Trends in CO₂* (page mise à jour le 19 nov. 2026) | https://gml.noaa.gov/ccgg/trends/ | 2026-11-29 |
+| CO₂ atmosphérique, moyenne mensuelle (Mauna Loa) | 426,69 ppm pour octobre 2026, contre 426,07 ppm en septembre 2026 (+0,62 ppm sur un mois) ; donnée de la dernière année encore préliminaire ; comparaison octobre 2025 : 424,87 ppm (−1,82 ppm sur un an, lue le 30 nov.) | octobre 2026 | NOAA GML, *Trends in CO₂* (page mise à jour le 19 nov. 2026) | https://gml.noaa.gov/ccgg/trends/ | 2026-11-30 |
 | CO₂ atmosphérique, moyenne annuelle mondiale | moyenne annuelle non relevée (le fichier annuel NOAA n'a été servi que dans une version de juillet 2024 s'arrêtant à 2023 : 419,31 ± 0,15 ppm). Lus à la place : moyenne mensuelle mondiale 427,62 ppm en juin 2026 (juin 2025 : 425,90 ppm) ; croissance annuelle 2,06 ± 0,08 ppm/an en 2025, 3,76 ± 0,11 en 2024, 2,70 ± 0,13 en 2023 | juin 2026 ; 2023-2025 | NOAA GML, moyenne de surface marine mondiale (pages mises à jour les 5 et 8 sept. 2026) | https://gml.noaa.gov/ccgg/trends/global.html ; https://gml.noaa.gov/ccgg/trends/gl_gr.html | 2026-09-20 |
 | Méthane atmosphérique, moyenne mondiale | 1 939,44 ppb (mai 2025 : 1 933,18 ppb) ; croissance annuelle 2025 : 5,14 ppb | mai 2026 | NOAA GML, *Trends in CH₄* (page mise à jour le 5 sept. 2026) | https://gml.noaa.gov/ccgg/trends_ch4/ | 2026-09-20 |
 | Anomalie de température mondiale, dernière année complète (réf. 1850-1900) | ERA5 : +1,47 °C (14,97 °C ; +0,59 °C par rapport à 1991-2020), 3ᵉ année la plus chaude, 0,01 °C sous 2023 et 0,13 °C sous 2024 ; moyenne 2023-2025 supérieure à 1,5 °C. OMM : « about 1.43 ± 0.13 °C », 2ᵉ ou 3ᵉ année selon le jeu de données. Rappel : une ou trois années ne valent pas franchissement de la limite de l'accord de Paris (moyenne sur ~20 ans) | 2025 | Copernicus C3S (ERA5), 14 janv. 2026 ; OMM, *State of the Global Climate 2025*, 23 mars 2026 | https://climate.copernicus.eu/copernicus-2025-was-third-hottest-year-record ; https://wmo.int/news/media-centre/earths-climate-swings-increasingly-out-of-balance | 2026-09-20 |
@@ -41,7 +41,7 @@ Format d'une ligne du tableau :
 
 | Indicateur | Valeur | Période | Source | Lien | Relevé le |
 | --- | --- | --- | --- | --- | --- |
-| Surfaces brûlées en Europe (UE), année en cours | 703 709 ha depuis le 1ᵉʳ janv. 2026 au 4 nov. (UE, feux >30 ha) ; portail effis.jrc.ec.europa.eu toujours illisible (redirection dynamique) mais valeur relue avec succès le 29 nov. via une page alternative du JRC (« current wildfire situation »), confirmant la même valeur, inchangée depuis le 19 nov. | 1ᵉʳ janv.-4 nov. 2026 | Commission européenne, JRC / EFFIS, page « current wildfire situation in Europe » (mise à jour le 6 nov. 2026) | https://joint-research-centre.ec.europa.eu/scientific-activities/natural-and-man-made-hazards/forest-fires/current-wildfire-situation-europe_en | 2026-11-29 |
+| Surfaces brûlées en Europe (UE), année en cours | 703 709 ha depuis le 1ᵉʳ janv. 2026 au 4 nov. (UE, feux >30 ha) ; portail effis.jrc.ec.europa.eu toujours illisible (redirection dynamique) mais valeur relue avec succès via une page alternative du JRC (« current wildfire situation »), confirmant la même valeur, inchangée depuis le 19 nov. | 1ᵉʳ janv.-4 nov. 2026 | Commission européenne, JRC / EFFIS, page « current wildfire situation in Europe » (mise à jour le 6 nov. 2026) | https://joint-research-centre.ec.europa.eu/scientific-activities/natural-and-man-made-hazards/forest-fires/current-wildfire-situation-europe_en | 2026-11-30 |
 | Niveau des nappes en France | 64 % des points sous les normales au 1ᵉˣ novembre 2026 (contre 66 % au 1ᵉˣ octobre 2026) ; 18 % (16 % au 1ᵉˣ oct.) au-dessus des normales ; situation plus favorable qu'au 1ᵉˣ novembre 2025 (seulement 32 % des points au-dessus des normales à cette date, contre 18 % cette année) — écart interannuel à noter avec prudence (période différente) | 1ᵉˣ novembre 2026 | BRGM, bulletin de situation des nappes au 1er novembre 2026 (publié le 9 nov. 2026, lu directement) | https://www.brgm.fr/fr/actualite/communique-presse/nappes-eau-souterraine-au-1er-novembre-2026 | 2026-11-12 |
 
 | Déclin des populations de vertébrés suivies (Indice Planète Vivante) | déclin moyen de 73 % de l'abondance des populations suivies entre 1970 et 2022 (35 803 séries de populations, 5 790 espèces de vertébrés) ; par milieu : eau douce −85 %, milieux terrestres −69 %, milieux marins −59 % (ces répartitions par milieu et par région reprises d'une source de presse indépendante, non relues dans le rapport technique complet) ; environ la moitié des populations suivies stables ou en hausse ; édition 2026 cohérente avec celle de 2024, +295 espèces et +967 populations suivies. Indice calculé par la Zoological Society of London (ZSL), publié par le WWF (ONG) | 1970-2022 | WWF / ZSL, *2026 Living Planet Report* (8 oct. 2026) | https://www.worldwildlife.org/publications/2026-living-planet-report/ | 2026-10-11 |
@@ -85,6 +85,17 @@ correction déjà appliquée à `echeances.md` le 2026-11-22. Rien d'autre n'est
 perdu : toute évolution significative figure déjà, datée, dans les tableaux
 ci-dessus et dans les briefs quotidiens cités.)*
 
+- Passage du 2026-11-30 (brief) : CO₂ Mauna Loa revérifié directement, inchangé (426,69 ppm,
+  octobre, page toujours datée du 19 nov.), comparaison octobre 2025 lue pour la première fois
+  (424,87 ppm). EFFIS/JRC revérifié directement via la page alternative du JRC, inchangé
+  (703 709 ha au 4 nov., page toujours datée du 6 nov.). ENSO et bulletin BRGM non dus à
+  réactualisation, non revérifiés directement aujourd'hui. Mission Écologie (PLF 2027, Sénat) :
+  séance publique tenue aujourd'hui comme prévu au calendrier budgétaire officiel, résultat du
+  vote non encore publié à l'heure du brief, point ajouté en « à réévaluer » dans
+  `echeances.md`. UE, règlement méthane (report à 2029) : recherche sur le vote en plénière du
+  Parlement européen sans élément nouveau trouvé. PFAS (ECHA), études d'attribution récentes,
+  calendrier IPBES, AR7 du GIEC : non revérifiés directement aujourd'hui ou sans élément
+  nouveau suffisamment corroboré.
 - Passage du 2026-11-29 (brief) : CO₂ Mauna Loa revérifié directement, inchangé (426,69 ppm,
   octobre). EFFIS/JRC : le portail effis.jrc.ec.europa.eu reste illisible, mais une page
   alternative du JRC (« current wildfire situation in Europe ») a pu être lue avec succès,
