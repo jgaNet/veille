@@ -3,6 +3,7 @@
 Mémoire anti-doublon. Les lignes de plus de 30 jours sont élaguées à chaque passage.
 Format : `- AAAA-MM-JJ HH:MM — [nature] sujet — chemin`
 
+- 2026-11-30 20:15 — [marche] PLFSS 2027 : calendrier de la nouvelle lecture précisé par le dossier officiel de l'Assemblée nationale (commission depuis le 20 novembre, 854 amendements, séance publique le 8 décembre, non le 7) — exostic/daily/2026/11/2026-11-30-brief-exostic.md
 - 2026-11-28 20:15 — [stack] Amazon EKS 1.34 : rappel à 4 jours de la fin du support standard (2 décembre), bascule automatique en support étendu facturé 0,60 $/cluster/heure — exostic/daily/2026/11/2026-11-28-brief-exostic.md
 - 2026-11-26 20:15 — [marche] PLFSS 2027 : échec de la commission mixte paritaire (26 nov.), retour à l'Assemblée nationale pour nouvelle lecture (commission dès le 30 nov., séance publique annoncée à partir du 7 déc.) — exostic/daily/2026/11/2026-11-26-brief-exostic.md
 - 2026-11-25 20:15 — [securite] Traefik : trois avis de sécurité (déni de service non authentifié via la compression Brotli, contournement de l'authentification TLS multi-locataires), correctifs 3.7.20/3.8.0/2.11.64 — exostic/daily/2026/11/2026-11-25-brief-exostic.md
