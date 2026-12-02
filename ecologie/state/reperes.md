@@ -42,7 +42,7 @@ Format d'une ligne du tableau :
 | Indicateur | Valeur | Période | Source | Lien | Relevé le |
 | --- | --- | --- | --- | --- | --- |
 | Surfaces brûlées en Europe (UE), année en cours | 703 709 ha depuis le 1ᵉʳ janv. 2026 au 4 nov. (UE, feux >30 ha) ; page du JRC relue avec succès (« current wildfire situation »), confirmant la même valeur, inchangée depuis le 19 nov. | 1ᵉʳ janv.-4 nov. 2026 | Commission européenne, JRC / EFFIS, page « current wildfire situation in Europe » (mise à jour le 6 nov. 2026) | https://joint-research-centre.ec.europa.eu/scientific-activities/natural-and-man-made-hazards/forest-fires/current-wildfire-situation-europe_en | 2026-12-01 |
-| Niveau des nappes en France | 64 % des points sous les normales au 1ᵉˣ novembre 2026 (contre 66 % au 1ᵉˣ octobre 2026) ; 18 % (16 % au 1ᵉˣ oct.) au-dessus des normales ; situation plus favorable qu'au 1ᵉˣ novembre 2025 (seulement 32 % des points au-dessus des normales à cette date, contre 18 % cette année) — écart interannuel à noter avec prudence (période différente) | 1ᵉˣ novembre 2026 | BRGM, bulletin de situation des nappes au 1er novembre 2026 (publié le 9 nov. 2026, lu directement) | https://www.brgm.fr/fr/actualite/communique-presse/nappes-eau-souterraine-au-1er-novembre-2026 | 2026-11-12 |
+| Niveau des nappes en France | 66 % des points sous les normales au 15 novembre 2026 (contre 64 % au 1ᵉʳ novembre 2026) ; 15 % au-dessus des normales (contre 18 % au 1ᵉʳ nov.) ; légère dégradation sur deux semaines, le BRGM qualifiant lui-même la situation de « similaire aux états précédents » ; aucune comparaison chiffrée fournie avec la même date de 2025 dans ce bulletin | 15 novembre 2026 | BRGM, bulletin de situation des nappes au 15 novembre 2026 (publié le 20 nov. 2026, lu directement) | https://www.brgm.fr/fr/actualite/communique-presse/nappes-eau-souterraine-au-15-novembre-2026 | 2026-12-02 |
 
 | Déclin des populations de vertébrés suivies (Indice Planète Vivante) | déclin moyen de 73 % de l'abondance des populations suivies entre 1970 et 2022 (35 803 séries de populations, 5 790 espèces de vertébrés) ; par milieu : eau douce −85 %, milieux terrestres −69 %, milieux marins −59 % (ces répartitions par milieu et par région reprises d'une source de presse indépendante, non relues dans le rapport technique complet) ; environ la moitié des populations suivies stables ou en hausse ; édition 2026 cohérente avec celle de 2024, +295 espèces et +967 populations suivies. Indice calculé par la Zoological Society of London (ZSL), publié par le WWF (ONG) | 1970-2022 | WWF / ZSL, *2026 Living Planet Report* (8 oct. 2026) | https://www.worldwildlife.org/publications/2026-living-planet-report/ | 2026-10-11 |
 
@@ -85,6 +85,21 @@ correction déjà appliquée à `echeances.md` le 2026-11-22. Rien d'autre n'est
 perdu : toute évolution significative figure déjà, datée, dans les tableaux
 ci-dessus et dans les briefs quotidiens cités.)*
 
+- Passage du 2026-12-02 (brief) : CO₂ Mauna Loa revérifié directement, inchangé (426,69 ppm, octobre,
+  page toujours datée du 19 nov.). EFFIS/JRC revérifié directement via la page « current wildfire
+  situation », inchangé (703 709 ha au 4 nov., page toujours datée du 6 nov.). Nappes BRGM : bulletin
+  du 15 novembre 2026 (publié le 20 nov., lu pour la première fois) — 66 % des points sous les normales
+  (contre 64 % au 1ᵉʳ nov.), 15 % au-dessus (contre 18 %), légère dégradation qualifiée de « similaire »
+  par le BRGM lui-même ; ligne mise à jour ci-dessus, pas d'alerte (évolution mineure). ENSO non
+  revérifié avec succès (discussion de décembre du CPC pas encore publiée à l'heure du brief, dernière
+  disponible datée du 8 oct.). UE, règlement méthane (report à 2029) : recherche ciblée sans élément
+  nouveau trouvé (vote définitif du Parlement en plénière et accord formel du Conseil toujours
+  attendus). France, budget de la mission Écologie (PLF 2027, Sénat) : dossier législatif officiel lu
+  directement (page mise à jour le 2 déc.), confirme que la discussion en séance ne reprend pas avant
+  le 6 décembre, rien de nouveau. Rattrapage (lu pour la première fois aujourd'hui) : échec du GIEC
+  (IPCC-65, Addis-Abeba, clôturée le 16 oct.) à fixer le calendrier de l'AR7 et le budget du cycle —
+  voir le brief du jour et echeances.md ; bulletin Copernicus (C3S) du 11 nov. sur le franchissement
+  quasi certain de 1,5 °C pour 2026 et pour la moyenne 2023-2026 — voir le brief du jour.
 - Passage du 2026-12-01 (brief) : CO₂ Mauna Loa revérifié directement, inchangé (426,69 ppm, octobre,
   page toujours datée du 19 nov.). EFFIS/JRC revérifié directement, inchangé (703 709 ha au 4 nov.,
   page toujours datée du 6 nov.). ENSO et bulletin BRGM non dus à réactualisation, non revérifiés
