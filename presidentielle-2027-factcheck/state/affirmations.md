@@ -9,6 +9,8 @@ auteur ou par un autre, s'enregistre en réutilisant son `id`. Les fiches
 complètes vivent dans `presidentielle-2027-factcheck/claims/` et ne sont jamais supprimées. Cet
 index n'est pas élagué et n'est jamais agrégé par candidat ou par parti.
 
+- PRES27-20261205-002 | CONFIRMÉ | 9/10 | Raphaël Glucksmann (Place publique) | 1 | 2026-12-04 | La dette publique de la France atteint environ 3 600 milliards d'euros.
+- PRES27-20261205-001 | IMPRÉCIS | 7/10 | Marine Le Pen (Rassemblement national) | 1 | 2026-12-04 | Environ 80 % des licences bureautiques ou collaboratives utilisées par l'État sont fournies par des éditeurs américains.
 - PRES27-20261204-001 | CONFIRMÉ | 8/10 | Marine Le Pen (Rassemblement national) | 1 | 2026-12-03 | Si elle est élue, la France pourrait, avec l'Italie, l'Espagne et la Pologne, constituer une minorité de blocage au Conseil de l'Union européenne, ces quatre pays représentant ensemble une part de la population de l'UE supérieure au seuil requis.
 - PRES27-20261124-004 | CONFIRMÉ | 9/10 | Édouard Philippe (Horizons) | 1 | 2026-11-24 | L'Australie vise à éliminer le cancer du col de l'utérus d'ici 2035.
 - PRES27-20261124-003 | CONFIRMÉ | 9/10 | Édouard Philippe (Horizons) | 1 | 2026-11-24 | En Écosse, aucun cas de cancer du col de l'utérus n'a été détecté chez les femmes entièrement vaccinées contre les papillomavirus (HPV) à 12 ou 13 ans.
