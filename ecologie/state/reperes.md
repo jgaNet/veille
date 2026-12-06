@@ -15,7 +15,7 @@ Format d'une ligne du tableau :
 
 | Indicateur | Valeur | Période | Source | Lien | Relevé le |
 | --- | --- | --- | --- | --- | --- |
-| CO₂ atmosphérique, moyenne mensuelle (Mauna Loa) | 426,69 ppm pour octobre 2026, contre 426,07 ppm en septembre 2026 (+0,62 ppm sur un mois) ; donnée de la dernière année encore préliminaire ; comparaison octobre 2025 : 424,87 ppm (−1,82 ppm sur un an, lue le 30 nov.) | octobre 2026 | NOAA GML, *Trends in CO₂* (page mise à jour le 19 nov. 2026) | https://gml.noaa.gov/ccgg/trends/ | 2026-12-04 |
+| CO₂ atmosphérique, moyenne mensuelle (Mauna Loa) | 426,69 ppm pour octobre 2026, contre 426,07 ppm en septembre 2026 (+0,62 ppm sur un mois) ; donnée de la dernière année encore préliminaire ; comparaison octobre 2025 : 424,87 ppm (−1,82 ppm sur un an, lue le 30 nov.) | octobre 2026 | NOAA GML, *Trends in CO₂* (page mise à jour le 19 nov. 2026) | https://gml.noaa.gov/ccgg/trends/ | 2026-12-06 |
 | CO₂ atmosphérique, moyenne annuelle mondiale | moyenne annuelle non relevée (le fichier annuel NOAA n'a été servi que dans une version de juillet 2024 s'arrêtant à 2023 : 419,31 ± 0,15 ppm). Lus à la place : moyenne mensuelle mondiale 427,62 ppm en juin 2026 (juin 2025 : 425,90 ppm) ; croissance annuelle 2,06 ± 0,08 ppm/an en 2025, 3,76 ± 0,11 en 2024, 2,70 ± 0,13 en 2023 | juin 2026 ; 2023-2025 | NOAA GML, moyenne de surface marine mondiale (pages mises à jour les 5 et 8 sept. 2026) | https://gml.noaa.gov/ccgg/trends/global.html ; https://gml.noaa.gov/ccgg/trends/gl_gr.html | 2026-09-20 |
 | Méthane atmosphérique, moyenne mondiale | 1 939,44 ppb (mai 2025 : 1 933,18 ppb) ; croissance annuelle 2025 : 5,14 ppb | mai 2026 | NOAA GML, *Trends in CH₄* (page mise à jour le 5 sept. 2026) | https://gml.noaa.gov/ccgg/trends_ch4/ | 2026-09-20 |
 | Anomalie de température mondiale, dernière année complète (réf. 1850-1900) | ERA5 : +1,47 °C (14,97 °C ; +0,59 °C par rapport à 1991-2020), 3ᵉ année la plus chaude, 0,01 °C sous 2023 et 0,13 °C sous 2024 ; moyenne 2023-2025 supérieure à 1,5 °C. OMM : « about 1.43 ± 0.13 °C », 2ᵉ ou 3ᵉ année selon le jeu de données. Rappel : une ou trois années ne valent pas franchissement de la limite de l'accord de Paris (moyenne sur ~20 ans) | 2025 | Copernicus C3S (ERA5), 14 janv. 2026 ; OMM, *State of the Global Climate 2025*, 23 mars 2026 | https://climate.copernicus.eu/copernicus-2025-was-third-hottest-year-record ; https://wmo.int/news/media-centre/earths-climate-swings-increasingly-out-of-balance | 2026-09-20 |
@@ -76,6 +76,17 @@ passage :
   niveau de la mer en 2024 cité par UN News (24 sept.) n'a pas été relu dans
   un rapport de l'OMM : non inscrit.
 
+- Passage du 2026-12-06 (brief) : CO₂ Mauna Loa revérifié directement, inchangé (426,69 ppm, octobre,
+  page toujours datée du 19 nov.). EFFIS/JRC, ENSO et bulletin BRGM non dus à réactualisation, non
+  revérifiés directement aujourd'hui. UE, règlement méthane : accord provisoire du 19 nov. toujours non
+  formellement adopté par le Conseil, aucune publication au Journal officiel trouvée. Restriction PFAS
+  (ECHA) : aucun élément nouveau trouvé sur la transmission à la Commission européenne. PLF 2027
+  (mission Écologie, Sénat) : échéance du 6 décembre pour la reprise du vote des crédits non confirmée
+  dans son issue à l'heure du brief (dossier législatif consulté, floor débat prévu 6-9 déc. sans
+  détail par mission). Une information nouvelle traitée dans le brief du jour (hors tableau
+  d'indicateurs) : résolution du budget 2027 du GIEC (AR7) lors de la reprise virtuelle de la 65ᵉ
+  session plénière (1-3 déc., conclue le 4 déc.) — calendrier des rapports renvoyé à mars 2027 — voir
+  le brief du jour et `echeances.md`.
 - Passage du 2026-12-05 (brief) : CO₂ Mauna Loa, EFFIS/JRC, ENSO (discussion CPC de décembre toujours non publiée) et bulletin BRGM (toujours non paru début décembre) revérifiés, inchangés. UE, règlement méthane et restriction PFAS (ECHA) : recherches ciblées sans élément nouveau trouvé au-delà de ce qui était déjà connu le 4 déc. PLF 2027 (mission Écologie, Sénat) : page du dossier législatif revérifiée (mise à jour le 5 déc.), vote des crédits toujours attendu le 6 décembre, aucun élément nouveau. GIEC (AR7) : une session plénière virtuelle de reprise annoncée pour le 1-3 décembre n'a pas pu être confirmée dans son issue par une source lue directement — voir le brief du jour et `echeances.md`. Deux informations nouvelles traitées dans le brief du jour (hors tableau d'indicateurs) : premier mois (novembre 2026) à dépasser +2 °C par rapport au préindustriel selon des données préliminaires Copernicus (ligne mise à jour ci-dessus) ; bilan climatique annuel 2026 de Météo-France, confirmant l'année la plus chaude en France depuis 1900 (nouvelle ligne ajoutée ci-dessus).
 
 *(Le journal narratif « Passage du JJ… » tenu au jour le jour dans cette
