@@ -32,6 +32,12 @@ Format d'une ligne du tableau :
 | Réchauffement observé en France, rythme récent | +1,8 °C depuis l'ère préindustrielle (réf. 1900-1930), environ 1,5 fois le rythme mondial moyen ; recommandation du HCC : au moins doubler le rythme actuel de baisse des émissions (passer de près de −2 %/an à plus de −4 %/an en moyenne sur 2026-2028) pour respecter la trajectoire du 3ᵉ budget carbone de la SNBC | 2025 (année de référence du rapport) | Haut Conseil pour le climat, rapport annuel 2026, *Lucidité, action, résilience* (9 juill. 2026) | https://www.hautconseilclimat.fr/publications/rapport-annuel-2026/ | 2026-10-02 |
 | Année 2026 en France (bilan encore provisoire, année non achevée) | 15,0 °C de moyenne nationale estimée, +2,0 °C par rapport à 1991-2020 — année la plus chaude depuis le début des mesures en 1900, devant 2022, 2023 et 2020 ; bascule inédite à l'échelle nationale de pluies hivernales abondantes (sols à humidité record en février) à une sécheresse estivale puis automnale historique. Incendies (ONF) : 3 200 feux de forêt, 78 400 ha brûlés (6 fois la moyenne des 20 dernières années, niveau le plus élevé depuis 1976) ; plus de 100 700 ha de végétation au total ; 9 incendies de plus de 1 000 ha, le plus grand (Saumos, Gironde) ayant brûlé 37 296 ha ; 80 % des départements touchés par un feu de plus de 50 ha pendant l'été. Chiffres cités par la ministre lors de la présentation (non lus dans le communiqué primaire de Météo-France, source secondaire AFP) : ≈1,9 °C de l'anomalie attribuée au changement climatique (provisoire) ; ≈8 000 décès en excès liés aux vagues de chaleur de l'été (bilan provisoire de Santé publique France) | année 2026 (provisoire) | Météo-France, communiqué du 3 déc. 2026 ; AFP (3 déc. 2026) pour les chiffres d'attribution et de mortalité | https://meteofrance.com/presse/2026-est-lannee-la-plus-chaude-jamais-enregistree-en-france | 2026-12-05 |
 
+## Trajectoire et engagements
+
+| Indicateur | Valeur | Période | Source | Lien | Relevé le |
+| --- | --- | --- | --- | --- | --- |
+| Projection de réchauffement global résultant des engagements actuels | Politiques actuelles : 2,7 °C d'ici 2100 (contre 2,6 °C l'an dernier) ; objectifs nationaux (NDC) 2030/2035 tenus : 2,6 °C (inchangé) ; tous les engagements, « zéro émission nette » compris : 2,1 °C (contre 2,2 °C) ; scénario optimiste (tout tenu) : 1,9 °C ; franchissement de 1,5 °C en moyenne de long terme attendu vers 2030 selon cette trajectoire | édition 2026 (publiée à la COP31) | Climate Action Tracker (NewClimate Institute / Climate Analytics), *Global Update 2026* (12 nov. 2026) | https://climateactiontracker.org/publications/warming-projections-global-update-2026/ | 2026-12-08 |
+
 ## Limites planétaires
 
 | Indicateur | Valeur | Période | Source | Lien | Relevé le |
@@ -43,7 +49,7 @@ Format d'une ligne du tableau :
 | Indicateur | Valeur | Période | Source | Lien | Relevé le |
 | --- | --- | --- | --- | --- | --- |
 | Surfaces brûlées en Europe (UE), année en cours | 703 709 ha depuis le 1ᵉʳ janv. 2026 au 4 nov. (UE, feux >30 ha) ; page du JRC relue avec succès (« current wildfire situation »), confirmant la même valeur, inchangée depuis le 19 nov. | 1ᵉʳ janv.-4 nov. 2026 | Commission européenne, JRC / EFFIS, page « current wildfire situation in Europe » (mise à jour le 6 nov. 2026) | https://joint-research-centre.ec.europa.eu/scientific-activities/natural-and-man-made-hazards/forest-fires/current-wildfire-situation-europe_en | 2026-12-07 |
-| Niveau des nappes en France | 66 % des points sous les normales au 15 novembre 2026 (contre 64 % au 1ᵉʳ novembre 2026) ; 15 % au-dessus des normales (contre 18 % au 1ᵉʳ nov.) ; légère dégradation sur deux semaines, le BRGM qualifiant lui-même la situation de « similaire aux états précédents » ; aucune comparaison chiffrée fournie avec la même date de 2025 dans ce bulletin | 15 novembre 2026 | BRGM, bulletin de situation des nappes au 15 novembre 2026 (publié le 20 nov. 2026, lu directement) | https://www.brgm.fr/fr/actualite/communique-presse/nappes-eau-souterraine-au-15-novembre-2026 | 2026-12-07 |
+| Niveau des nappes en France | 60 % des points sous les normales au 1ᵉʳ décembre 2026 (contre 64 % au 15 nov./1ᵉʳ nov.) ; 23 % dans la normale, 17 % au-dessus ; recharge amorcée par un mois de novembre pluvieux : 57 % des points en hausse sur 30 jours (contre 26 % en octobre), 15 % stables, 28 % en baisse (contre 55 % en octobre) ; BRGM qualifiant la situation de « toujours dégradée » sur une majorité du territoire ; comparaison chiffrée fiable avec décembre 2025 non retenue (incohérence relevée dans la lecture du bulletin) | 1ᵉʳ décembre 2026 | BRGM, bulletin de situation des nappes au 1ᵉʳ décembre 2026 (publié le 8 déc. 2026, lu directement) | https://www.brgm.fr/fr/actualite/communique-presse/nappes-eau-souterraine-au-1er-decembre-2026 | 2026-12-08 |
 
 | Déclin des populations de vertébrés suivies (Indice Planète Vivante) | déclin moyen de 73 % de l'abondance des populations suivies entre 1970 et 2022 (35 803 séries de populations, 5 790 espèces de vertébrés) ; par milieu : eau douce −85 %, milieux terrestres −69 %, milieux marins −59 % (ces répartitions par milieu et par région reprises d'une source de presse indépendante, non relues dans le rapport technique complet) ; environ la moitié des populations suivies stables ou en hausse ; édition 2026 cohérente avec celle de 2024, +295 espèces et +967 populations suivies. Indice calculé par la Zoological Society of London (ZSL), publié par le WWF (ONG) | 1970-2022 | WWF / ZSL, *2026 Living Planet Report* (8 oct. 2026) | https://www.worldwildlife.org/publications/2026-living-planet-report/ | 2026-10-11 |
 
@@ -76,6 +82,14 @@ passage :
   niveau de la mer en 2024 cité par UN News (24 sept.) n'a pas été relu dans
   un rapport de l'OMM : non inscrit.
 
+- Passage du 2026-12-08 (brief) : CO₂ Mauna Loa revérifié directement, inchangé (426,69 ppm, octobre, page toujours
+  datée du 19 nov.). EFFIS/JRC revérifié directement, inchangé (703 709 ha au 4 nov., page toujours datée du 6 nov.).
+  ENSO non revérifié avec succès (discussion de décembre du CPC pas encore publiée). UE, règlement méthane et
+  restriction PFAS (ECHA) : recherches ciblées sans élément nouveau trouvé au-delà de ce qui était déjà connu le
+  7 déc. Deux informations nouvelles traitées dans le brief du jour (hors tableau d'indicateurs ci-dessus pour la
+  première, incluse ci-dessus pour la seconde) : *Global Update 2026* du Climate Action Tracker sur l'écart entre
+  engagements climatiques et trajectoire de réchauffement (publié le 12 nov., lu pour la première fois aujourd'hui) ;
+  bulletin BRGM des nappes au 1ᵉʳ décembre 2026 (ligne mise à jour ci-dessus).
 - Passage du 2026-12-07 (brief) : CO₂ Mauna Loa revérifié directement, inchangé (426,69 ppm, octobre, page toujours
   datée du 19 nov.). EFFIS/JRC revérifié directement, inchangé (703 709 ha au 4 nov., page toujours datée du 6 nov.).
   ENSO non revérifié avec succès (discussion de décembre du CPC pas encore publiée). Bulletin BRGM non dû (page des
