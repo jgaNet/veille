@@ -9,6 +9,7 @@ auteur ou par un autre, s'enregistre en réutilisant son `id`. Les fiches
 complètes vivent dans `presidentielle-2027-factcheck/claims/` et ne sont jamais supprimées. Cet
 index n'est pas élagué et n'est jamais agrégé par candidat ou par parti.
 
+- PRES27-20261209-001 | NON VÉRIFIABLE | sans note | Marine Le Pen (Rassemblement national) | 1 | 2026-12-08 | Le plafonnement à 1 000 euros de l'abattement de 10 % pour frais professionnels des retraités, voté par le Sénat, représenterait une hausse d'impôts de 3,7 milliards d'euros et ferait entrer dans l'impôt sur le revenu 600 000 retraités jusqu'ici non imposables.
 - PRES27-20261205-002 | CONFIRMÉ | 9/10 | Raphaël Glucksmann (Place publique) | 1 | 2026-12-04 | La dette publique de la France atteint environ 3 600 milliards d'euros.
 - PRES27-20261205-001 | IMPRÉCIS | 7/10 | Marine Le Pen (Rassemblement national) | 1 | 2026-12-04 | Environ 80 % des licences bureautiques ou collaboratives utilisées par l'État sont fournies par des éditeurs américains.
 - PRES27-20261204-001 | CONFIRMÉ | 8/10 | Marine Le Pen (Rassemblement national) | 1 | 2026-12-03 | Si elle est élue, la France pourrait, avec l'Italie, l'Espagne et la Pologne, constituer une minorité de blocage au Conseil de l'Union européenne, ces quatre pays représentant ensemble une part de la population de l'UE supérieure au seuil requis.
