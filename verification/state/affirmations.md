@@ -8,6 +8,7 @@ Les fiches complètes vivent dans `verification/claims/` et ne sont jamais
 supprimées. Cet index n'énumère que les affirmations encore utiles au
 dédoublonnage : une affirmation `clos` en sort après 30 jours.
 
+- CLAIM-20261210-001 | 0/10 | FAUX / RÉFUTÉ | clos | 2026-12-10T17:43:00+01:00 | Un tableau présenté comme établi à partir des registres de décès (Totenbücher) du camp d'Auschwitz montrerait que, sur la base des certificats de décès conservés, davantage de chrétiens (notamment polonais) que de juifs sont morts à Auschwitz.
 - CLAIM-20260919-039 | 6/10 | TROMPEUR | en-cours | 2026-12-09T17:41:00+01:00 | Les États-Unis, le Danemark et le Groenland ont conclu un accord donnant aux États-Unis un « contrôle permanent » sur la sécurité du Groenland.
 - CLAIM-20261130-001 | 5/10 | INCERTAIN | en-cours | 2026-12-09T17:41:00+01:00 | Selon une enquête du Washington Post publiée le 28 novembre 2026, des forces iraniennes auraient utilisé le service satellite Starlink de SpaceX pour leurs communications militaires et des opérations de drones contre des installations américaines pendant la guerre entre les États-Unis et l'Iran en 2026, après que des frappes américaines eurent perturbé une partie des réseaux de communication conventionnels iraniens.
 - CLAIM-20261208-001 | 0/10 | FAUX / RÉFUTÉ | en-cours | 2026-12-08T17:42:00+01:00 | Une lettre ouverte publiée en ligne et attribuée aux familles des victimes de l'attentat de Bondi Beach (14 décembre 2025, Sydney) exigerait la démission du Premier ministre australien Anthony Albanese.
