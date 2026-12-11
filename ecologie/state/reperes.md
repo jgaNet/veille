@@ -48,7 +48,7 @@ Format d'une ligne du tableau :
 
 | Indicateur | Valeur | Période | Source | Lien | Relevé le |
 | --- | --- | --- | --- | --- | --- |
-| Surfaces brûlées en Europe (UE), année en cours | 703 709 ha depuis le 1ᵉʳ janv. 2026 au 4 nov. (UE, feux >30 ha) ; page du JRC relue avec succès (« current wildfire situation »), confirmant la même valeur, inchangée depuis le 19 nov. | 1ᵉʳ janv.-4 nov. 2026 | Commission européenne, JRC / EFFIS, page « current wildfire situation in Europe » (mise à jour le 6 nov. 2026) | https://joint-research-centre.ec.europa.eu/scientific-activities/natural-and-man-made-hazards/forest-fires/current-wildfire-situation-europe_en | 2026-12-09 |
+| Surfaces brûlées en Europe (UE), année en cours | 703 709 ha depuis le 1ᵉʳ janv. 2026 au 4 nov. (UE, feux >30 ha) ; page du JRC relue avec succès (« current wildfire situation »), confirmant la même valeur, inchangée depuis le 19 nov. | 1ᵉʳ janv.-4 nov. 2026 | Commission européenne, JRC / EFFIS, page « current wildfire situation in Europe » (mise à jour le 6 nov. 2026) | https://joint-research-centre.ec.europa.eu/scientific-activities/natural-and-man-made-hazards/forest-fires/current-wildfire-situation-europe_en | 2026-12-11 |
 | Niveau des nappes en France | 60 % des points sous les normales au 1ᵉʳ décembre 2026 (contre 64 % au 15 nov./1ᵉʳ nov.) ; 23 % dans la normale, 17 % au-dessus ; recharge amorcée par un mois de novembre pluvieux : 57 % des points en hausse sur 30 jours (contre 26 % en octobre), 15 % stables, 28 % en baisse (contre 55 % en octobre) ; BRGM qualifiant la situation de « toujours dégradée » sur une majorité du territoire ; comparaison chiffrée fiable avec décembre 2025 non retenue (incohérence relevée dans la lecture du bulletin) | 1ᵉʳ décembre 2026 | BRGM, bulletin de situation des nappes au 1ᵉʳ décembre 2026 (publié le 8 déc. 2026, lu directement) | https://www.brgm.fr/fr/actualite/communique-presse/nappes-eau-souterraine-au-1er-decembre-2026 | 2026-12-08 |
 
 | Déclin des populations de vertébrés suivies (Indice Planète Vivante) | déclin moyen de 73 % de l'abondance des populations suivies entre 1970 et 2022 (35 803 séries de populations, 5 790 espèces de vertébrés) ; par milieu : eau douce −85 %, milieux terrestres −69 %, milieux marins −59 % (ces répartitions par milieu et par région reprises d'une source de presse indépendante, non relues dans le rapport technique complet) ; environ la moitié des populations suivies stables ou en hausse ; édition 2026 cohérente avec celle de 2024, +295 espèces et +967 populations suivies. Indice calculé par la Zoological Society of London (ZSL), publié par le WWF (ONG) | 1970-2022 | WWF / ZSL, *2026 Living Planet Report* (8 oct. 2026) | https://www.worldwildlife.org/publications/2026-living-planet-report/ | 2026-10-11 |
@@ -82,6 +82,18 @@ passage :
   niveau de la mer en 2024 cité par UN News (24 sept.) n'a pas été relu dans
   un rapport de l'OMM : non inscrit.
 
+- Passage du 2026-12-11 (brief) : CO₂ Mauna Loa revérifié directement, inchangé (426,69 ppm, octobre, page toujours
+  datée du 19 nov.). EFFIS/JRC revérifié directement, inchangé (703 709 ha au 4 nov., page toujours datée du 6 nov.).
+  Bulletin BRGM non dû (dernier bulletin le 8 déc., portant sur le 1ᵉʳ décembre). UE, règlement méthane et restriction
+  PFAS (ECHA) : recherches ciblées sans élément nouveau trouvé (page RAC/SEAC consultée datée de décembre 2025, sans
+  actualisation décembre 2026 trouvée). GIEC (AR7) : revérifié, un article de Carbon Brief (8 déc., lu aujourd'hui)
+  apporte des détails supplémentaires sur l'accord budgétaire partiel déjà connu (citation de J. Skea, rôle de la
+  Chine dans l'accord), sans élément nouveau substantiel sur le fond. Deux informations nouvelles traitées dans le
+  brief du jour (hors tableau d'indicateurs ci-dessus) : étude relue par les pairs sur l'acidification des eaux
+  côtières de Terre Adélie, Antarctique (*Biogeosciences*, 19 nov. 2026, lue pour la première fois) ; *Emissions Gap
+  Report 2026* du PNUE (publié le 21 oct. 2026, lu pour la première fois). France, PLF 2027 : nouvelle lecture à
+  l'Assemblée nationale aujourd'hui (49.3 attendu sur la partie recettes) — procédure générale sans élément nouveau
+  spécifique à la trajectoire écologique, la mission Écologie ayant déjà été actée le 7 décembre.
 - Passage du 2026-12-10 (brief) : bulletin officiel Copernicus C3S de novembre 2026 publié ce jour, lu directement
   (ligne mise à jour ci-dessus — +2,05 °C/1850-1900, mois de novembre le plus chaud d'ERA5, anomalie mensuelle la
   plus élevée tous mois confondus, second jeu de données encore attendu). Discussion CPC/NOAA de décembre sur
