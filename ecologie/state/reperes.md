@@ -82,6 +82,18 @@ passage :
   niveau de la mer en 2024 cité par UN News (24 sept.) n'a pas été relu dans
   un rapport de l'OMM : non inscrit.
 
+- Passage du 2026-12-13 (brief) : CO₂ Mauna Loa revérifié directement, inchangé (426,69 ppm, octobre, page toujours
+  datée du 19 nov.). EFFIS/JRC revérifié directement, inchangé (703 709 ha au 4 nov., page toujours datée du 6 nov.).
+  Bulletin BRGM non dû (dernier bulletin le 8 déc., portant sur le 1ᵉʳ décembre ; le suivant est attendu début
+  janvier). UE, règlement méthane : recherche ciblée sans publication au Journal officiel trouvée — voir
+  `echeances.md`, note inchangée 9/10. UE, restriction PFAS (ECHA) : deux relais professionnels supplémentaires
+  (renewablematter.eu, gmp-compliance.org) confirment en détail l'avis final déjà connu du comité SEAC, sans élément
+  nouveau sur le fond — note inchangée 7/10. GIEC (AR7) : revérifié sans élément nouveau depuis le 11 déc. France,
+  PLF 2027 : échec de la commission mixte paritaire du 9 décembre confirmé, nouvelle lecture à l'Assemblée nationale
+  depuis le 11 décembre, recours à l'article 49.3 attendu sur le volet recettes — procédure générale sans élément
+  nouveau spécifique à la trajectoire écologique, la mission Écologie ayant déjà été actée le 7 décembre. Aucune
+  information nouvelle suffisamment corroborée n'a été trouvée aujourd'hui au-delà de ces réverifications de
+  routine — voir le brief du jour.
 - Passage du 2026-12-12 (brief) : CO₂ Mauna Loa revérifié directement, inchangé (426,69 ppm, octobre, page toujours
   datée du 19 nov.). EFFIS/JRC revérifié directement, inchangé (703 709 ha au 4 nov., page toujours datée du 6 nov.).
   Bulletin BRGM non dû (dernier bulletin le 8 déc.). UE, règlement méthane : adoption finale par le Conseil de l'UE
