@@ -9,6 +9,7 @@ auteur ou par un autre, s'enregistre en réutilisant son `id`. Les fiches
 complètes vivent dans `presidentielle-2027-factcheck/claims/` et ne sont jamais supprimées. Cet
 index n'est pas élagué et n'est jamais agrégé par candidat ou par parti.
 
+- PRES27-20261214-001 | NON VÉRIFIABLE | sans note | Alexandra Martin (Nouvelle Énergie) | 1 | 2026-12-13 | Le parti Nouvelle Énergie compte 200 000 adhérents.
 - PRES27-20261212-001 | FAUX | 1/10 | David Lisnard (Nouvelle Énergie) | 1 | 2026-12-10 | Le fondement légal de la déchéance de nationalité qu'il propose d'élargir aux délits graves et répétés commis par des binationaux naturalisés se trouve dans l'article 45 du Code civil.
 - PRES27-20261209-001 | NON VÉRIFIABLE | sans note | Marine Le Pen (Rassemblement national) | 1 | 2026-12-08 | Le plafonnement à 1 000 euros de l'abattement de 10 % pour frais professionnels des retraités, voté par le Sénat, représenterait une hausse d'impôts de 3,7 milliards d'euros et ferait entrer dans l'impôt sur le revenu 600 000 retraités jusqu'ici non imposables.
 - PRES27-20261205-002 | CONFIRMÉ | 9/10 | Raphaël Glucksmann (Place publique) | 1 | 2026-12-04 | La dette publique de la France atteint environ 3 600 milliards d'euros.
