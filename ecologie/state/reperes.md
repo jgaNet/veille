@@ -82,6 +82,19 @@ passage :
   niveau de la mer en 2024 cité par UN News (24 sept.) n'a pas été relu dans
   un rapport de l'OMM : non inscrit.
 
+- Passage du 2026-12-14 (brief) : CO₂ Mauna Loa revérifié directement, inchangé (426,69 ppm, octobre, page toujours
+  datée du 19 nov.). EFFIS/JRC revérifié directement, inchangé (703 709 ha au 4 nov., page toujours datée du 6 nov.).
+  Bulletin BRGM non dû (dernier bulletin le 8 déc., portant sur le 1ᵉʳ décembre ; le suivant est généralement publié
+  début janvier). UE, règlement méthane : recherche directe sur EUR-Lex et sur les communiqués du Conseil de l'UE,
+  aucune publication au Journal officiel confirmée — une mention non datée via un article professionnel (MLex, accès
+  payant) n'a pas pu être corroborée — voir `echeances.md`, note inchangée 9/10. UE, restriction PFAS (ECHA) :
+  recherche ciblée sans élément nouveau trouvé — note inchangée 7/10. GIEC (AR7) : revérifié sans élément nouveau
+  depuis le 11 déc. France, PLF 2027 : nouvelle lecture toujours en cours à l'Assemblée nationale, recours au 49.3
+  évoqué par la presse sur le volet recettes — procédure générale sans élément nouveau spécifique à la trajectoire
+  écologique au-delà des crédits de la mission déjà actés le 7 décembre. Deux informations nouvelles traitées dans le
+  brief du jour (hors tableau d'indicateurs ci-dessus) : étude *Nature* du 9 déc. 2026 sur l'effet limité d'un AMOC
+  affaibli sur les températures européennes d'ici 2100 ; prévision du Met Office pour 2027 (1,70 °C [1,58-1,82] par
+  rapport au préindustriel, publiée le 10 déc. 2026).
 - Passage du 2026-12-13 (brief) : CO₂ Mauna Loa revérifié directement, inchangé (426,69 ppm, octobre, page toujours
   datée du 19 nov.). EFFIS/JRC revérifié directement, inchangé (703 709 ha au 4 nov., page toujours datée du 6 nov.).
   Bulletin BRGM non dû (dernier bulletin le 8 déc., portant sur le 1ᵉʳ décembre ; le suivant est attendu début
@@ -115,7 +128,7 @@ passage :
   Chine dans l'accord), sans élément nouveau substantiel sur le fond. Deux informations nouvelles traitées dans le
   brief du jour (hors tableau d'indicateurs ci-dessus) : étude relue par les pairs sur l'acidification des eaux
   côtières de Terre Adélie, Antarctique (*Biogeosciences*, 19 nov. 2026, lue pour la première fois) ; *Emissions Gap
-  Report 2026* du PNUE (publié le 21 oct. 2026, lu pour la première fois). France, PLF 2027 : nouvelle lecture à
+  Report 2026* du PNUE (publié le 21 oct. 2026, lue pour la première fois). France, PLF 2027 : nouvelle lecture à
   l'Assemblée nationale aujourd'hui (49.3 attendu sur la partie recettes) — procédure générale sans élément nouveau
   spécifique à la trajectoire écologique, la mission Écologie ayant déjà été actée le 7 décembre.
 - Passage du 2026-12-10 (brief) : bulletin officiel Copernicus C3S de novembre 2026 publié ce jour, lu directement
