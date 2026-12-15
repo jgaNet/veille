@@ -41,7 +41,7 @@ Format d'une ligne du tableau :
 ## Limites planétaires
 
 | Indicateur | Valeur | Période | Source | Lien | Relevé le |
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | Limites planétaires franchies | 7 limites sur 9 dépassées (changement climatique, intégrité de la biosphère, changement d'usage des sols, cycles biogéochimiques azote/phosphore, nouvelles entités chimiques, eau douce, acidification des océans franchie pour la première fois cette édition), toutes en détérioration ; 2 limites non dépassées (aérosols atmosphériques, appauvrissement de l'ozone stratosphérique) ; seule la version résumée du rapport a été lue (pas la version complète avec zones et valeurs détaillées par limite) | édition 2026 | Potsdam Institute for Climate Impact Research (PIK), *Planetary Health Check 2026* (résumé, 21 sept. 2026) | https://www.planetaryhealthcheck.org/ | 2026-09-21 |
 
 ## Vivant et milieux
@@ -52,6 +52,7 @@ Format d'une ligne du tableau :
 | Niveau des nappes en France | 60 % des points sous les normales au 1ᵉʳ décembre 2026 (contre 64 % au 15 nov./1ᵉʳ nov.) ; 23 % dans la normale, 17 % au-dessus ; recharge amorcée par un mois de novembre pluvieux : 57 % des points en hausse sur 30 jours (contre 26 % en octobre), 15 % stables, 28 % en baisse (contre 55 % en octobre) ; BRGM qualifiant la situation de « toujours dégradée » sur une majorité du territoire ; comparaison chiffrée fiable avec décembre 2025 non retenue (incohérence relevée dans la lecture du bulletin) | 1ᵉʳ décembre 2026 | BRGM, bulletin de situation des nappes au 1ᵉʳ décembre 2026 (publié le 8 déc. 2026, lu directement) | https://www.brgm.fr/fr/actualite/communique-presse/nappes-eau-souterraine-au-1er-decembre-2026 | 2026-12-08 |
 
 | Déclin des populations de vertébrés suivies (Indice Planète Vivante) | déclin moyen de 73 % de l'abondance des populations suivies entre 1970 et 2022 (35 803 séries de populations, 5 790 espèces de vertébrés) ; par milieu : eau douce −85 %, milieux terrestres −69 %, milieux marins −59 % (ces répartitions par milieu et par région reprises d'une source de presse indépendante, non relues dans le rapport technique complet) ; environ la moitié des populations suivies stables ou en hausse ; édition 2026 cohérente avec celle de 2024, +295 espèces et +967 populations suivies. Indice calculé par la Zoological Society of London (ZSL), publié par le WWF (ONG) | 1970-2022 | WWF / ZSL, *2026 Living Planet Report* (8 oct. 2026) | https://www.worldwildlife.org/publications/2026-living-planet-report/ | 2026-10-11 |
+| Liste rouge mondiale de l'UICN, total des espèces évaluées et menacées | 180 090 espèces évaluées, 50 633 menacées d'extinction (mise à jour du 3 déc. 2026) ; mollusques d'eau douce : 5 586 espèces évaluées, 44 % menacées ; parmi les changements de statut de cette édition : rorqual boréal « En danger » → « Vulnérable » (≈45 000 adultes) ; oryx d'Arabie « Vulnérable » → « Quasi menacée » (>1 200 adultes sauvages) ; babiroussa de Célèbes « Vulnérable » → « En danger critique » (peste porcine africaine) | mise à jour déc. 2026 | UICN, communiqué du 3 déc. 2026, confirmé par Euronews et Down To Earth (4 déc. 2026) | https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red | 2026-12-15 |
 
 ## Non relevé lors de l'amorçage
 
@@ -82,6 +83,18 @@ passage :
   niveau de la mer en 2024 cité par UN News (24 sept.) n'a pas été relu dans
   un rapport de l'OMM : non inscrit.
 
+- Passage du 2026-12-15 (brief) : CO₂ Mauna Loa revérifié directement, inchangé (426,69 ppm, octobre, page toujours
+  datée du 19 nov.). EFFIS/JRC revérifié directement, inchangé (703 709 ha au 4 nov., page toujours datée du 6 nov.).
+  Bulletin BRGM non dû (dernier bulletin le 8 déc., portant sur le 1ᵉʳ décembre ; le suivant est généralement publié
+  début janvier). UE, règlement méthane : recherche directe sur EUR-Lex et sur les communiqués du Conseil de l'UE,
+  aucune publication au Journal officiel confirmée ; une affirmation non datée et non vérifiable d'un article
+  professionnel sous abonnement (MLex) n'a pas pu être corroborée — voir `echeances.md`, note inchangée 9/10. UE,
+  restriction PFAS (ECHA) : recherche ciblée sans élément nouveau trouvé — note inchangée 7/10. GIEC (AR7) : revérifié
+  sans élément nouveau depuis le 11 déc. France, PLF 2027 : échéance du 17 déc. (recours possible aux ordonnances)
+  non encore atteinte, aucun élément nouveau spécifique à la trajectoire écologique au-delà des crédits de la mission
+  déjà actés le 7 déc. Une information nouvelle traitée dans le brief du jour (nouvelle ligne ajoutée ci-dessus) :
+  mise à jour de décembre 2026 de la Liste rouge mondiale de l'UICN (communiqué du 3 déc., lu pour la première fois,
+  confirmé par Euronews et Down To Earth).
 - Passage du 2026-12-14 (brief) : CO₂ Mauna Loa revérifié directement, inchangé (426,69 ppm, octobre, page toujours
   datée du 19 nov.). EFFIS/JRC revérifié directement, inchangé (703 709 ha au 4 nov., page toujours datée du 6 nov.).
   Bulletin BRGM non dû (dernier bulletin le 8 déc., portant sur le 1ᵉʳ décembre ; le suivant est généralement publié
