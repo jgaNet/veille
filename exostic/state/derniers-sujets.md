@@ -3,6 +3,7 @@
 Mémoire anti-doublon. Les lignes de plus de 30 jours sont élaguées à chaque passage.
 Format : `- AAAA-MM-JJ HH:MM — [nature] sujet — chemin`
 
+- 2026-12-17 20:15 — [marche] PLFSS et PLF 2027 : quatre nouvelles motions de censure rejetées (16 déc., 145/169 voix sur le PLFSS, 134/167 voix sur le PLF), les deux textes réputés adoptés en nouvelle lecture et transmis au Sénat, nouveaux 49.3 déclenchés le soir, adoption définitive attendue le 18 décembre — exostic/daily/2026/12/2026-12-17-brief-exostic.md
 - 2026-12-16 20:15 — [marche] Loi résilience (NIS2/DORA/CER) : définitivement adoptée par le Parlement — Assemblée nationale (14 déc., 230 voix contre 58), Sénat (15 déc., 342 voix contre 1) — exostic/daily/2026/12/2026-12-16-brief-exostic.md
 - 2026-12-14 20:15 — [marche] PLFSS/PLF 2027 : quatre motions de censure rejetées (130/172 voix sur le PLFSS, 125/166 sur le PLF, seuil 288), deux nouveaux 49.3 déclenchés (PLFSS 3e partie, PLF 2e partie), nouvelles motions attendues le 16 décembre ; [marche] Loi résilience (NIS2/DORA/CER) : vote solennel à l'Assemblée prévu ce jour, Sénat attendu le 15 décembre, résultat non confirmé à l'heure de la rédaction — exostic/daily/2026/12/2026-12-14-brief-exostic.md
 - 2026-12-12 20:15 — [stack] TypeScript 7.1 RC (4 décembre) : restauration de l'API du compilateur, supprimée en 7.0 ; [marche] Loi résilience (NIS2/DORA/REC) : accord en commission mixte paritaire (10 décembre), vote solennel des conclusions prévu le 14 décembre à l'Assemblée nationale — exostic/daily/2026/12/2026-12-12-brief-exostic.md
