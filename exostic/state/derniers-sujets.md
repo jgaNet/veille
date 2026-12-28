@@ -4,6 +4,7 @@
 Mémoire anti-doublon. Les lignes de plus de 30 jours sont élaguées à chaque passage.
 Format : `- AAAA-MM-JJ HH:MM — [nature] sujet — chemin`
 
+- 2026-12-28 20:15 — [marche] Point hebdomadaire (lundi) : PLF/PLFSS 2027 (2026-919 DC, 2026-918 DC) et loi résilience toujours sans décision ni promulgation au 28 décembre (vérifié directement sur conseil-constitutionnel.fr) — exostic/daily/2026/12/2026-12-28-brief-exostic.md
 - 2026-12-26 20:00 — [securite] npm : date cible de fin des jetons bypass-2FA précisée au 28 février 2027 (remplace « janvier 2027 », signalée le 2026-12-22) — exostic/daily/2026/12/2026-12-26-brief-exostic.md
 - 2026-12-23 20:15 — [marche] PLF et PLFSS 2027 : saisine du Conseil constitutionnel désormais effectivement déposée (21 décembre, plusieurs groupes parlementaires et le Premier ministre), décision attendue au plus tard le 31 décembre, promulgation suspendue jusque-là — exostic/daily/2026/12/2026-12-23-brief-exostic.md
 - 2026-12-22 20:00 — [securite] npm : échéance de janvier 2027 (fin des jetons contournant la 2FA) entrée dans la fenêtre de signalement des 30 jours ; suivi CVE-2026-143945 (Node.js) : score CVSS 9,8 affiché par une base tierce non revue (GHSA), toujours absent de l'avis officiel — exostic/daily/2026/12/2026-12-22-brief-exostic.md
@@ -22,4 +23,3 @@ Format : `- AAAA-MM-JJ HH:MM — [nature] sujet — chemin`
 - 2026-12-01 20:15 — [marche] PLFSS 2027 : date de la séance publique de nouvelle lecture corrigée à 7 décembre (non 8), 921 amendements déposés — exostic/daily/2026/12/2026-12-01-brief-exostic.md
 - 2026-11-30 20:15 — [marche] PLFSS 2027 : calendrier de la nouvelle lecture précisé par le dossier officiel de l'Assemblée nationale (commission depuis le 20 novembre, 854 amendements, séance publique le 8 décembre, non le 7) — exostic/daily/2026/11/2026-11-30-brief-exostic.md
 - 2026-11-28 20:15 — [stack] Amazon EKS 1.34 : rappel à 4 jours de la fin du support standard (2 décembre), bascule automatique en support étendu facturé 0,60 $/cluster/heure — exostic/daily/2026/11/2026-11-28-brief-exostic.md
-- 2026-11-26 20:15 — [marche] PLFSS 2027 : échec de la commission mixte paritaire (26 nov.), retour à l'Assemblée nationale pour nouvelle lecture (commission dès le 30 nov., séance publique annoncée à partir du 7 déc.) — exostic/daily/2026/11/2026-11-26-brief-exostic.md
