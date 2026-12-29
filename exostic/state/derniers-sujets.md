@@ -4,6 +4,7 @@
 Mémoire anti-doublon. Les lignes de plus de 30 jours sont élaguées à chaque passage.
 Format : `- AAAA-MM-JJ HH:MM — [nature] sujet — chemin`
 
+- 2026-12-29 20:15 — [stack] Kubernetes 1.38 publié (GA, 16 décembre) : redimensionnement de pod sans redémarrage et partage de GPU passés stables, nftables backend par défaut de kube-proxy ; [securite] Mise en garde officielle du projet Kubernetes contre un faux canal de divulgation de vulnérabilités (sorona.xyz) pour Kubernetes/etcd — exostic/daily/2026/12/2026-12-29-brief-exostic.md
 - 2026-12-28 20:15 — [marche] Point hebdomadaire (lundi) : PLF/PLFSS 2027 (2026-919 DC, 2026-918 DC) et loi résilience toujours sans décision ni promulgation au 28 décembre (vérifié directement sur conseil-constitutionnel.fr) — exostic/daily/2026/12/2026-12-28-brief-exostic.md
 - 2026-12-26 20:00 — [securite] npm : date cible de fin des jetons bypass-2FA précisée au 28 février 2027 (remplace « janvier 2027 », signalée le 2026-12-22) — exostic/daily/2026/12/2026-12-26-brief-exostic.md
 - 2026-12-23 20:15 — [marche] PLF et PLFSS 2027 : saisine du Conseil constitutionnel désormais effectivement déposée (21 décembre, plusieurs groupes parlementaires et le Premier ministre), décision attendue au plus tard le 31 décembre, promulgation suspendue jusque-là — exostic/daily/2026/12/2026-12-23-brief-exostic.md
@@ -22,4 +23,3 @@ Format : `- AAAA-MM-JJ HH:MM — [nature] sujet — chemin`
 - 2026-12-02 20:15 — [marche] PLFSS 2027 : date de séance en nouvelle lecture de nouveau au 8 décembre (non 7), champ instable sur quatre lectures ; [stack] Node.js : publication de sécurité annoncée pour le 9 décembre — exostic/daily/2026/12/2026-12-02-brief-exostic.md
 - 2026-12-01 20:15 — [marche] PLFSS 2027 : date de la séance publique de nouvelle lecture corrigée à 7 décembre (non 8), 921 amendements déposés — exostic/daily/2026/12/2026-12-01-brief-exostic.md
 - 2026-11-30 20:15 — [marche] PLFSS 2027 : calendrier de la nouvelle lecture précisé par le dossier officiel de l'Assemblée nationale (commission depuis le 20 novembre, 854 amendements, séance publique le 8 décembre, non le 7) — exostic/daily/2026/11/2026-11-30-brief-exostic.md
-- 2026-11-28 20:15 — [stack] Amazon EKS 1.34 : rappel à 4 jours de la fin du support standard (2 décembre), bascule automatique en support étendu facturé 0,60 $/cluster/heure — exostic/daily/2026/11/2026-11-28-brief-exostic.md
